@@ -358,7 +358,7 @@ Paragraf 14 je **zrušovacím ustanovením**. Zrušuje tri skupiny dovtedajšíc
 2. celú vyhlášku Ústrednej správy pre rozvoj miestneho hospodárstva č. 177/1964 Zb., ktorou sa vykonávajú niektoré ustanovenia zákona č. 41/1964 Zb. o hospodárení s bytmi,
 3. s platnosťou pre Slovenskú republiku § 20 vyhlášky Ústrednej správy pre rozvoj miestneho hospodárstva č. 60/1964 Zb. o úhrade za užívanie bytu a za služby spojené s užívaním bytu v znení vyhlášky č. 15/1992 Zb.
 
-Z výpočtu je zrejmé, že zákon nahrádzal vykonávaciu úpravu z obdobia centrálneho prideľovania bytov. Formulácia „s platnosťou pre Slovenskú republiku“ v bode 3 odráža federatívne usporiadanie v čase prijatia zákona – Slovenská národná rada mohla zrušiť federálny vykonávací predpis len s účinkami pre územie Slovenskej republiky.
+Z výpočtu je zrejmé, že zákon nahrádzal vykonávaciu úpravu z obdobia centrálneho prideľovania bytov. Formulácia „s platnosťou pre Slovenskú republiku“ v bode 3 odráža federatívne usporiadanie v čase prijatia zákona – Slovenská národná rada mohla celoštátny vykonávací predpis z roku 1964 zrušiť len s účinkami pre územie Slovenskej republiky.
 
 Zrušovacie ustanovenie pôsobilo jednorazovo dňom účinnosti zákona (§ 15); zrušené predpisy ani ich ustanovenia sa jeho neskoršou zmenou neobnovujú. Pre súčasnú aplikáciu zákona má § 14 význam najmä pri posudzovaní skutkových stavov a právnych vzťahov z obdobia pred jeho účinnosťou.
 

@@ -22,7 +22,7 @@ Zákon stojí na niekoľkých inštitútoch:
 - **povoľovacia pôsobnosť obce** – zlúčenie, rozdelenie a dočasné nebytové použitie bytov vo vlastníctve štátu alebo obce (§ 6 až § 9) a pokuty za porušenie povinností (§ 10),
 - **bytová politika obce** – spolupráca s prenajímateľmi a poradie uchádzačov o obecné byty ustanovené všeobecne záväzným nariadením (§ 11, § 12).
 
-Komentované znenie obsahuje údaje viazané na pomery v čase prijatia zákona (napríklad výšku pokuty v Kčs v § 10 ods. 1, pojem obvodného úradu v § 12 ods. 1 či odkazy v poznámkach pod čiarou na predpisy z rokov 1990 až 1998). Komentár ich uvádza tak, ako vyplývajú zo zdroja, a pri jednotlivých ustanoveniach upozorňuje na ich výkladový význam.
+Komentované znenie obsahuje údaje viazané na pomery v čase prijatia zákona (napríklad výšku pokuty v Kčs v § 10 ods. 1, pojem obvodného úradu v § 12 ods. 1 či odkazy v poznámkach pod čiarou na predpisy z rokov 1976 až 1998). Komentár ich uvádza tak, ako vyplývajú zo zdroja, a pri jednotlivých ustanoveniach upozorňuje na ich výkladový význam.
 
 ## Systematika zákona
 
