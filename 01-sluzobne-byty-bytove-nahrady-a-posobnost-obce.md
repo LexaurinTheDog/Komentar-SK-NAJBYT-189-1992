@@ -54,6 +54,13 @@ Odsek 4 stanovuje dve podmienky osoby nájomcu: výkon práce, na ktorú je náj
 
 Príklad: Obec prenajme byt v budove základnej školy školníkovi, ktorý v obci nemá iné bývanie. Ide o služobný byt podľa odseku 2 písm. a); ak by školník v obci vlastnil rodinný dom, podmienka odseku 4 by splnená nebola.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/184/2017](https://obcan.justice.sk/content/public/item/f6c8315b-5c00-49a3-8940-4f6d562c6e13) — 29. 1. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-184-2017.md)
+  > „Najvyšší súd v rozhodnutí sp. zn. MCdo 51/2001 poukázal na to, že ustanovenia § 703 až 708 Občianskeho zákonníka (t.j. ustanovenia o spoločnom nájme bytu manželmi) neplatia pre byty trvale určené ako služobné byty, byty osobitného určenia a byty v domoch osobitného určenia (§ 709 Občianskeho zákonníka).“
+  >
+  > „V už uvedenom rozhodnutí (MCdo 51/2001) najvyšší súd pripomenul, že podľa § 1 ods. 1 zákona č. 189/1992 Zb. o úprave niektorých pomerov súvisiacich s nájmom bytov a bytovými náhradami služobným bytom je byt, ktorého nájomca vykonáva prácu, na ktorú je nájom služobného bytu viazaný. Otázku, kedy ide o byt služobný, riešil najvyšší súd aj v rozhodnutí sp. zn. 3 Cdo 59/2008, v ktorom dospel k názoru, že právo spoločného nájmu bytu manželmi nevzniká v služobných bytoch. Nositeľom hmotnoprávneho oprávnenia je v prípade takéhoto bytu manžel, ktorému bol byt pridelený.“
+
 ### § 2 — Byty osobitného určenia
 
 **Znenie predpisu:**

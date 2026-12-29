@@ -44,7 +44,7 @@ Pre malý rozsah zákona nie je komentár ďalej členený. Pri každom ustanove
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie komentára.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex; jeho text sa ručne nemení. Výklad vznikol bez komerčných právnych databáz, výlučne zo samotného textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia a výhrada
 
